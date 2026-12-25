@@ -1,5 +1,5 @@
 # Stage 0: install dependencies (shared bun workspace)
-FROM oven/bun:1.4 AS deps
+FROM oven/bun:1.5 AS deps
 
 WORKDIR /app
 
